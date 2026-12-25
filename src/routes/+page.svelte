@@ -62,7 +62,7 @@
     </div>
   </section>
   <nav class="flex lg:flex-row flex-col bg-tertiary-500 justify-center items-center lg:p-8 p-4 gap-y-2">
-    <h1 class="font-ostrich_black text-on-tertiary-token lg:text-5xl text-center text-2xl w-full lg:grow">{heros[1]}</h1>
+    <h1 class="font-ostrich_black text-tertiary-contrast-500 lg:text-5xl text-center text-2xl w-full lg:grow">{heros[1]}</h1>
     <a
       href="#contact-us-form"
       class="lg:px-16 lg:py-4 px-8 py-2 bg-primary-500 rounded-[999px] lg:shrink text-white font-ostrich_black lg:whitespace-nowrap hover:bg-white hover:text-tertiary-500"
@@ -83,6 +83,6 @@
     </div>
     <a
       href="https://www.google.com/search?q=dogs+by+nature+dayton+reviews&sca_esv=4a613a7dfdc85553&sca_upv=1&sxsrf=ADLYWIJmYNWU-S6rLOIUOFAqGnNx_nDc4w%3A1724607188046&source=hp&ei=1GrLZuYL7uTk2g_noZDgDw&iflsig=AL9hbdgAAAAAZst45MiseGkTiwS6dza70KrrnuftbvaN&ved=0ahUKEwjmxcW21pCIAxVuMlkFHecQBPwQ4dUDCBg&uact=5&oq=dogs+by+nature+dayton+reviews&gs_lp=Egdnd3Mtd2l6Ih1kb2dzIGJ5IG5hdHVyZSBkYXl0b24gcmV2aWV3czIFEAAYgAQyCxAAGIAEGIYDGIoFMgsQABiABBiGAxiKBTIIEAAYgAQYogQyCBAAGIAEGKIEMggQABiABBiiBDIIEAAYgAQYogRIvilQ2AJY6ihwBHgAkAEAmAF_oAHUFaoBBDMwLjK4AQPIAQD4AQGYAiSgApIWqAIKwgIHECMYJxjqAsICChAjGIAEGCcYigXCAhEQLhiABBixAxjRAxiDARjHAcICCxAuGIAEGNEDGMcBwgILEC4YgAQYsQMYgwHCAg4QLhiABBixAxjRAxjHAcICDhAAGIAEGLEDGIMBGIoFwgIEECMYJ8ICCBAuGIAEGLEDwgIIEAAYgAQYsQPCAgsQLhiABBixAxjUAsICCxAAGIAEGJIDGIoFwgILEC4YgAQYxwEYrwHCAggQABiABBjJA8ICDhAuGIAEGLEDGIMBGNQCwgIOEAAYgAQYsQMYgwEYyQPCAgsQABiABBixAxiDAcICDhAuGIAEGMcBGI4FGK8BwgIEEAAYA8ICBRAuGIAEwgIGEAAYFhgewgICECbCAggQABgWGB4YD8ICCBAAGKIEGIkFmAMFkgcEMzMuM6AHo-0B&sclient=gws-wiz#lrd=0x8840850d161a03db:0xd883eb6b49bd58f3,1,,,,"
-      class="px-8 py-4 bg-primary-500 rounded-[999px] text-on-primary-token font-ostrich_black hover:bg-tertiary-500 text-center">View More</a>
+      class="px-8 py-4 bg-primary-500 rounded-[999px] text-primary-contrast-500 font-ostrich_black hover:bg-tertiary-500 text-center">View More</a>
   </section>
 </main>

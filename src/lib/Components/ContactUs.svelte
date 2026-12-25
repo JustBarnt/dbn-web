@@ -62,7 +62,7 @@
       </label>
       <button
         type="submit"
-        class="self-center text-on-primary-token font-ostrich_black">Send</button>
+        class="self-center text-primary-contrast-500 font-ostrich_black">Send</button>
     </form>
   </div>
 </section>

@@ -31,6 +31,6 @@
   {/each}
   <a
     href="/classes#{Class.Anchor}"
-    class="font-ostrich_black px-12 py-2 rounded-[999px] text-primary-500 !bg-gray-100 hover:!bg-tertiary-500 hover:!text-white"
+    class="font-ostrich_black px-12 py-2 rounded-[999px] text-primary-500 bg-gray-100! hover:!bg-tertiary-500 hover:text-white!"
     >{Class.Title === "Group Training" ? "Learn More" : "Pricing"}</a>
 </article>

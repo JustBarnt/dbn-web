@@ -27,7 +27,7 @@
         {#each about.Dogs as item, index}
           <div class="flex flex-col gap-y-4">
             <enhanced:img
-              class="shadow w-full h-auto {index == 0 ? 'louie' : 'ari'}"
+              class="shadow-sm w-full h-auto {index == 0 ? 'louie' : 'ari'}"
               src={index == 0 ? Louie : Ari}
               alt={item.alt}
               sizes="(min-width: 1024px) 50vw, 100vw"
