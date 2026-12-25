@@ -1,4 +1,8 @@
 {
+  "packageManager": "pnpm@10.18.2",
+  "engines": {
+    "node": ">=22.17"
+  },
   "name": "dbn-web",
   "version": "0.0.1",
   "private": true,
@@ -16,8 +20,8 @@
     "@skeletonlabs/skeleton": "^2.10.1",
     "@skeletonlabs/tw-plugin": "^0.4.0",
     "@sveltejs/adapter-static": "^3.0.11",
-    "@sveltejs/kit": "^2.0.0",
-    "@sveltejs/vite-plugin-svelte": "^3.0.0",
+    "@sveltejs/kit": "^2.70.4",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@types/eslint": "^8.56.7",
     "autoprefixer": "^10.4.19",
     "eslint": "^9.0.0",
@@ -28,13 +32,11 @@
     "postcss": "^8.4.38",
     "prettier": "^3.1.1",
     "prettier-plugin-svelte": "^3.1.2",
-    "svelte-check": "^3.6.0",
+    "svelte": "^5.63.0",
+    "svelte-check": "^4.8.2",
     "tailwindcss": "^3.4.4",
-    "typescript": "^5.0.0",
-    "vite": "^5.0.3"
+    "typescript": "^6.0.3",
+    "vite": "^8.4.6"
   },
-  "type": "module",
-  "dependencies": {
-    "svelte": "^4.2.18"
-  }
+  "type": "module"
 }
