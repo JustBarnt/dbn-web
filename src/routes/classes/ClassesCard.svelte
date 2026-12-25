@@ -19,13 +19,13 @@
 
 <div
   id={card_id}
-  class="card shadow-lg {width}">
+  class="card bg-surface-100 ring-1 ring-surface-900/5 shadow-lg {width}">
   <div class="flex flex-col p-4 items-center gap-y-2">
     {@render image?.()}
     <h2 class="font-neonoir text-3xl whitespace-nowrap">
       {card_title}
     </h2>
-    <h3 class="font-ostrich_black h3 text-primary-500">{price}</h3>
+    <h3 class="font-ostrich_black text-xl text-primary-500">{price}</h3>
     <div class="grid grid-cols-[35px_auto] grid-flow-row gap-2 items-center {card_points.length === 0 ? 'hidden' : ''}">
       {#each card_points as point}
         <img

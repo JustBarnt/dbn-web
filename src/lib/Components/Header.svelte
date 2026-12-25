@@ -5,7 +5,7 @@
   let pathname = $derived(page.url.pathname);
 </script>
 
-<header class="flex header-lg-styles flex-col gap-y-8 sticky top-0 z-1000 bg-surface-50/80 backdrop-blur-xs p-4 border-b-primary-500 border-b-8">
+<header class="flex lg:flex-row lg:justify-between lg:items-center flex-col gap-y-8 sticky top-0 z-1000 bg-surface-50/80 backdrop-blur-xs p-4 border-b-primary-500 border-b-8">
   <img
     class="self-center"
     width="280px"
@@ -27,7 +27,7 @@
     class="flex lg:flex-row lg:justify-end justify-between items-center"
     data-name="contact-el">
     <a
-      class="lg:mr-4 btn-lg min-w-fit rounded-[999px] bg-primary-500 hover:bg-tertiary-500 text-primary-contrast-500 font-neonoir"
+      class="lg:mr-4 text-lg px-7 py-3 min-w-fit rounded-[999px] bg-primary-500 hover:bg-tertiary-500 text-primary-contrast-500 font-neonoir"
       href="#contact-us-form">Contact Us</a>
     <a
       class="font-ostrich_black text-secondary-500 text-2xl whitespace-nowrap"

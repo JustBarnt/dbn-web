@@ -21,7 +21,7 @@
     Dogs By Nature ©️{new Date().getFullYear()}
   </div>
   <div
-    class="footer-lg-styles flex flex-col justify-around bg-tertiary-500"
+    class="lg:grid lg:grid-cols-[auto_auto_auto] flex flex-col justify-around bg-tertiary-500"
     data-name="footer-el">
     {#each Footer_Items as item}
       <div class="flex flex-col gap-2 lg:bg-tertiary-500 lg:even:bg-tertiary-500 even:bg-tertiary-700 p-4">
