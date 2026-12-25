@@ -1,11 +1,10 @@
 <script>
-  import about_img from "/assets/banners/About_Header.png";
   import Banner from "$lib/Components/Banner.svelte";
-  import Louie from "/assets/about/About_Louie.png";
-  import Ari from "/assets/about/About_Ari.png";
   import { site_content as page_content } from "$lib/content/content";
 
-  const banner_img = about_img;
+  const Louie = "/assets/about/About_Louie.png";
+  const Ari = "/assets/about/About_Ari.png";
+  const banner_img = "/assets/banners/About_Header.png";
   const banner_alt = "Sami Clark with her dog Ari."
   const about = page_content.About;
 </script>

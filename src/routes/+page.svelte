@@ -1,14 +1,13 @@
 <script>
-  import home_img from "/assets/banners/Home_Header.png";
   import Banner from "$lib/Components/Banner.svelte";
   import { site_content } from "$lib/content/content";
   import { testimonials as Testimonials } from "$lib/content/testimonials";
-  import home_certifications from "/assets/home/Home_Certifications.png";
   import Testimonial from "$lib/Components/Testimonial.svelte";
   import OfferingsArticle from "./OfferingsArticle.svelte";
   import ClassesArticle from "./ClassesArticle.svelte";
 
-  const banner_img = home_img;
+  const home_certifications = "/assets/home/Home_Certifications.png";
+  const banner_img = '/assets/banners/Home_Header.png';
   const banner_alt = "Image of a black and white pitpull in the grass.";
 
   const heros = site_content["Heros"];

@@ -1,5 +1,5 @@
 <script>
-  import PawBP from "/assets/our-classes/OurClasses_PawprintBulletPoint.png";
+  const PawBP = "/assets/our-classes/OurClasses_PawprintBulletPoint.png";
 
   
   
