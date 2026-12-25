@@ -1,4 +1,6 @@
 <script>
+  import home_certifications from "#lib/assets/home/Home_Certifications.png?w=1461;1080;768;540&enhanced";
+  import banner_img from "#lib/assets/banners/Home_Header.png?w=1921;1536;1080;768;540&enhanced";
   import Banner from "#lib/Components/Banner.svelte";
   import { site_content } from "#lib/content/content.js";
   import { testimonials as Testimonials } from "#lib/content/testimonials.js";
@@ -6,8 +8,6 @@
   import OfferingsArticle from "./OfferingsArticle.svelte";
   import ClassesArticle from "./ClassesArticle.svelte";
 
-  const home_certifications = "/assets/home/Home_Certifications.png";
-  const banner_img = "/assets/banners/Home_Header.png";
   const banner_alt = "Image of a black and white pitpull in the grass.";
 
   const heros = site_content["Heros"];
@@ -39,10 +39,14 @@
   <section
     id="Certifications"
     class="flex bg-primary-500 items-center justify-center lg:px-16 py-4">
-    <img
-      width="80%"
-      src={home_certifications}
-      alt="Certifications Earned" />
+    <div class="w-4/5">
+      <enhanced:img
+        class="w-full h-auto"
+        src={home_certifications}
+        alt="Certifications Earned"
+        sizes="80vw"
+        loading="lazy" />
+    </div>
   </section>
   <section
     id="Our-Classes"

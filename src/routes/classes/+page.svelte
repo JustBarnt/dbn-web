@@ -1,10 +1,10 @@
 <script>
+  import IconBanner from "#lib/assets/our-classes/OurClasses_Icons.png";
+  import banner_img from "#lib/assets/banners/OurClasses_Header.png?w=1921;1536;1080;768;540&enhanced";
   import Banner from "#lib/Components/Banner.svelte";
   import { site_content } from "#lib/content/content.js";
   import ClassesCard from "./ClassesCard.svelte";
 
-  const IconBanner = "/assets/our-classes/OurClasses_Icons.png";
-  const banner_img = "/assets/banners/OurClasses_Header.png";
   const banner_alt = "An image of a dog being walked.";
 
   const page_content = site_content["Our Classes"];
@@ -44,7 +44,8 @@
                   class="mx-auto"
                   width="75%"
                   src={Level.Image}
-                  alt="" />
+                  alt=""
+                  loading="lazy" />
               </div>
             {/snippet}
           </ClassesCard>
@@ -76,7 +77,8 @@
                   class="mx-auto"
                   width="75%"
                   src={Level.Image}
-                  alt="" />
+                  alt=""
+                  loading="lazy" />
               </div>
             {/snippet}
           </ClassesCard>
@@ -107,7 +109,8 @@
                   class="mx-auto"
                   width="75%"
                   src={Level.Image}
-                  alt="" />
+                  alt=""
+                  loading="lazy" />
               </div>
             {/snippet}
           </ClassesCard>

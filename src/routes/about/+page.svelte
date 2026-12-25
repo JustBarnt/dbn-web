@@ -1,10 +1,10 @@
 <script>
+  import Louie from "#lib/assets/about/About_Louie.png?w=801;540;400&enhanced";
+  import Ari from "#lib/assets/about/About_Ari.png?w=801;540;400&enhanced";
+  import banner_img from "#lib/assets/banners/About_Header.png?w=1921;1536;1080;768;540&enhanced";
   import Banner from "#lib/Components/Banner.svelte";
   import { site_content as page_content } from "#lib/content/content.js";
 
-  const Louie = "/assets/about/About_Louie.png";
-  const Ari = "/assets/about/About_Ari.png";
-  const banner_img = "/assets/banners/About_Header.png";
   const banner_alt = "Sami Clark with her dog Ari.";
   const about = page_content.About;
 </script>
@@ -26,10 +26,12 @@
       <div class="grid lg:grid-rows-1 lg:grid-cols-2 grid-cols-1 grid-rows-2 gap-x-12 py-8 ari-louie">
         {#each about.Dogs as item, index}
           <div class="flex flex-col gap-y-4">
-            <img
-              class="shadow {index == 0 ? 'louie' : 'ari'}"
+            <enhanced:img
+              class="shadow w-full h-auto {index == 0 ? 'louie' : 'ari'}"
               src={index == 0 ? Louie : Ari}
-              alt={item.alt} />
+              alt={item.alt}
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              loading="lazy" />
             <h1 class="h1 font-neonoir">{index == 0 ? "Louie" : "Ari"}</h1>
             {#each item.text as text}
               <p>{text}</p>

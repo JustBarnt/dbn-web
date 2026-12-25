@@ -1,5 +1,5 @@
 <script>
-  const PawBP = "/assets/our-classes/OurClasses_PawprintBulletPoint.png";
+  import PawBP from "#lib/assets/our-classes/OurClasses_PawprintBulletPoint.png";
 
   /**
    * @typedef {Object} Props

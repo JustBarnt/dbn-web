@@ -1,7 +1,7 @@
 <script>
   /**
    * @typedef {Object} Props
-   * @property {string} [banner_img]
+   * @property {import("@sveltejs/enhanced-img").Picture | string} [banner_img]
    * @property {string} [banner_alt]
    */
 
@@ -9,8 +9,9 @@
   let { banner_img = "", banner_alt = "" } = $props();
 </script>
 
-<img
-  class="self-center banner-img"
-  width="100%"
+<enhanced:img
+  class="self-center banner-img w-full h-auto"
   src={banner_img}
-  alt={banner_alt} />
+  alt={banner_alt}
+  sizes="100vw"
+  fetchpriority="high"/>

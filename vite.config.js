@@ -4,9 +4,11 @@ import adapter from "@sveltejs/adapter-static";
 import { vitePreprocess } from "@sveltejs/vite-plugin-svelte";
 import { sveltekit } from "@sveltejs/kit/vite";
 import { defineConfig } from "vite";
+import { enhancedImages } from "@sveltejs/enhanced-img";
 
 export default defineConfig({
   plugins: [
+    enhancedImages(),
     sveltekit({
       preprocess: vitePreprocess(),
       // adapter-auto only supports some environments, see https://kit.svelte.dev/docs/adapter-auto for a list.

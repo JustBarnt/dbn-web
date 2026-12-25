@@ -1,7 +1,7 @@
 <script>
+  import logo from "#lib/assets/logo.png";
   import { page } from "$app/state";
 
-  const logo = "/assets/logo.png";
   let pathname = $derived(page.url.pathname);
 </script>
 

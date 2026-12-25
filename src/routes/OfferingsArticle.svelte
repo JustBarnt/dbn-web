@@ -24,7 +24,8 @@
       width="100%"
       height="100%"
       src={Offering.Icon}
-      alt={Offering.Alt} />
+      alt={Offering.Alt}
+      loading="lazy" />
   </span>
   <div class="flex flex-col home-help">
     <h3 class="font-neonoir text-tertiary-500 text-3xl">

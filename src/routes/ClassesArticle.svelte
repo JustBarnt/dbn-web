@@ -21,7 +21,8 @@
   <img
     width="206px"
     src={Class.Image}
-    alt={Class.Alt} />
+    alt={Class.Alt}
+    loading="lazy" />
   <h3 class="font-neonoir text-2xl text-center">
     {Class.Title}
   </h3>
