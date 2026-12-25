@@ -1,11 +1,6 @@
 <script>
   const PawBP = "/assets/our-classes/OurClasses_PawprintBulletPoint.png";
 
-  
-  
-  
-  
-  
   /**
    * @typedef {Object} Props
    * @property {string} [width]
@@ -17,14 +12,7 @@
    */
 
   /** @type {Props} */
-  let {
-    width = "w-full",
-    card_title,
-    price,
-    card_points = [],
-    additional_info = "",
-    image
-  } = $props();
+  let { width = "w-full", card_title, price, card_points = [], additional_info = "", image } = $props();
 
   let card_id = $derived(card_title.replaceAll(/\s/g, ""));
 </script>

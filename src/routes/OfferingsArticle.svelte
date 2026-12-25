@@ -7,9 +7,6 @@
    * @property {string} Alt - The alternative text for the icon.
    */
 
-  
-  
-  
   /**
    * @typedef {Object} Props
    * @property {Offering} Offering

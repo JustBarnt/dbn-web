@@ -1,7 +1,7 @@
 <script>
-  import Facebook from "$lib/icons/facebook.svelte";
-  import Instagram from "$lib/icons/instagram.svelte";
-  import Messenger from "$lib/icons/messenger.svelte";
+  import Facebook from "#lib/icons/facebook.svelte";
+  import Instagram from "#lib/icons/instagram.svelte";
+  import Messenger from "#lib/icons/messenger.svelte";
 </script>
 
 <section

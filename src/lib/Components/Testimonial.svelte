@@ -1,5 +1,5 @@
 <script>
-  import Star from "$lib/icons/star.svelte";
+  import Star from "#lib/icons/star.svelte";
   /**
    * @typedef {Object} Props
    * @property {any} rating

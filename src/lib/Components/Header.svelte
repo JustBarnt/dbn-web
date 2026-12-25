@@ -16,11 +16,11 @@
     class="lg:w-1/3 lg:min-w-[400px]"
     data-name="nav-el">
     <ul class="font-ostrich_med dbn-ul-list lg:justify-between justify-evenly md:text-3xl text-2xl">
-      <li class={pathname === "/" ? "active": ""}><a href="/">HOME</a></li>
-      <li class={pathname === "/classes" ? "active": ""}><a href="/classes">OUR CLASSES</a></li>
-      <li class={pathname === "/faqs" ? "active": ""}><a href="/faqs">FAQS</a></li>
-      <li class={pathname === "/blogs" ? "active": ""}><a href="/blogs">BLOG</a></li>
-      <li class={pathname === "/about" ? "active": ""}><a href="/about">YOUR TRAINER</a></li>
+      <li class={pathname === "/" ? "active" : ""}><a href="/">HOME</a></li>
+      <li class={pathname === "/classes" ? "active" : ""}><a href="/classes">OUR CLASSES</a></li>
+      <li class={pathname === "/faqs" ? "active" : ""}><a href="/faqs">FAQS</a></li>
+      <li class={pathname === "/blogs" ? "active" : ""}><a href="/blogs">BLOG</a></li>
+      <li class={pathname === "/about" ? "active" : ""}><a href="/about">YOUR TRAINER</a></li>
     </ul>
   </nav>
   <div
@@ -29,6 +29,8 @@
     <a
       class="lg:mr-4 btn-lg min-w-fit rounded-[999px] bg-primary-500 hover:bg-tertiary-500 text-on-primary-token font-neonoir"
       href="#contact-us-form">Contact Us</a>
-    <a class="font-ostrich_black text-secondary-500 text-2xl whitespace-nowrap" href="tel:937-272-7697">937-272-7697</a>
+    <a
+      class="font-ostrich_black text-secondary-500 text-2xl whitespace-nowrap"
+      href="tel:937-272-7697">937-272-7697</a>
   </div>
 </header>

@@ -1,5 +1,5 @@
 <script>
-  import { site_content } from "$lib/content/content";
+  import { site_content } from "#lib/content/content.js";
   const faqs = Object.entries(site_content.FAQ);
 </script>
 

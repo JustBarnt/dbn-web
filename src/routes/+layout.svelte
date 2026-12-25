@@ -1,11 +1,11 @@
 <script>
-  import Footer from "$lib/Components/Footer.svelte";
-  import Header from "$lib/Components/Header.svelte";
-  import ContactUs from "$lib/Components/ContactUs.svelte";
+  import Footer from "#lib/Components/Footer.svelte";
+  import Header from "#lib/Components/Header.svelte";
+  import ContactUs from "#lib/Components/ContactUs.svelte";
   import "../app.css";
   import { afterNavigate } from "$app/navigation";
   import { onMount } from "svelte";
-  import { filterAnchors, handleAnchorClick, scrollToAnchor } from "$lib/Components/utils";
+  import { filterAnchors, handleAnchorClick, scrollToAnchor } from "#lib/Components/utils/index.js";
   /**
    * @typedef {Object} Props
    * @property {import('svelte').Snippet} [children]
@@ -15,6 +15,8 @@
   let { children } = $props();
 
   afterNavigate((event) => {
+    if (event.shallow && event.type === "goto") return;
+
     const hash = window.location.hash.replace("#", "");
     if (hash) scrollToAnchor(hash);
   });

@@ -8,7 +8,6 @@
    * @property {string} Anchor - The anchor link to jump to
    */
 
-  
   /**
    * @typedef {Object} Props
    * @property {ClassObj} Class

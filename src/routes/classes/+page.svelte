@@ -1,11 +1,11 @@
 <script>
-  import Banner from "$lib/Components/Banner.svelte";
-  import { site_content } from "$lib/content/content";
+  import Banner from "#lib/Components/Banner.svelte";
+  import { site_content } from "#lib/content/content.js";
   import ClassesCard from "./ClassesCard.svelte";
 
   const IconBanner = "/assets/our-classes/OurClasses_Icons.png";
-  const banner_img = '/assets/banners/OurClasses_Header.png';
-  const banner_alt =  "An image of a dog being walked.";
+  const banner_img = "/assets/banners/OurClasses_Header.png";
+  const banner_alt = "An image of a dog being walked.";
 
   const page_content = site_content["Our Classes"];
   const pkgs = page_content.Packages;
@@ -13,7 +13,9 @@
 </script>
 
 <main>
-  <Banner {banner_img} {banner_alt} />
+  <Banner
+    {banner_img}
+    {banner_alt} />
   <section
     id="PrivateLessons"
     class="flex flex-col lg:px-24 lg:py-16 px-12 py-8 bg-white gap-y-12">
@@ -37,14 +39,14 @@
             price={Level.Price}
             additional_info={Level.Additional}>
             {#snippet image()}
-                        <div>
+              <div>
                 <img
                   class="mx-auto"
                   width="75%"
                   src={Level.Image}
                   alt="" />
               </div>
-                      {/snippet}
+            {/snippet}
           </ClassesCard>
         {/each}
       </div>
@@ -69,14 +71,14 @@
             price={Level.Price}
             additional_info={Level.Additional}>
             {#snippet image()}
-                        <div>
+              <div>
                 <img
                   class="mx-auto"
                   width="75%"
                   src={Level.Image}
                   alt="" />
               </div>
-                      {/snippet}
+            {/snippet}
           </ClassesCard>
         {/each}
       </div>
@@ -100,14 +102,14 @@
             card_title={Level.Title}
             price={Level.Heading}>
             {#snippet image()}
-                        <div>
+              <div>
                 <img
                   class="mx-auto"
                   width="75%"
                   src={Level.Image}
                   alt="" />
               </div>
-                      {/snippet}
+            {/snippet}
           </ClassesCard>
         {/each}
       </div>

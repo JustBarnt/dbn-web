@@ -1,13 +1,13 @@
 <script>
-  import Banner from "$lib/Components/Banner.svelte";
-  import { site_content } from "$lib/content/content";
-  import { testimonials as Testimonials } from "$lib/content/testimonials";
-  import Testimonial from "$lib/Components/Testimonial.svelte";
+  import Banner from "#lib/Components/Banner.svelte";
+  import { site_content } from "#lib/content/content.js";
+  import { testimonials as Testimonials } from "#lib/content/testimonials.js";
+  import Testimonial from "#lib/Components/Testimonial.svelte";
   import OfferingsArticle from "./OfferingsArticle.svelte";
   import ClassesArticle from "./ClassesArticle.svelte";
 
   const home_certifications = "/assets/home/Home_Certifications.png";
-  const banner_img = '/assets/banners/Home_Header.png';
+  const banner_img = "/assets/banners/Home_Header.png";
   const banner_alt = "Image of a black and white pitpull in the grass.";
 
   const heros = site_content["Heros"];
@@ -18,7 +18,9 @@
 <main
   id="Home-Page"
   class="flex flex-col content w-full">
-  <Banner {banner_img} {banner_alt} />
+  <Banner
+    {banner_img}
+    {banner_alt} />
   <section
     id="Training-Details"
     class="w-full lg:px-16 lg:py-8 p-8 flex flex-col gap-8 bg-white">

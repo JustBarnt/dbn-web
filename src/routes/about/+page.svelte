@@ -1,16 +1,18 @@
 <script>
-  import Banner from "$lib/Components/Banner.svelte";
-  import { site_content as page_content } from "$lib/content/content";
+  import Banner from "#lib/Components/Banner.svelte";
+  import { site_content as page_content } from "#lib/content/content.js";
 
   const Louie = "/assets/about/About_Louie.png";
   const Ari = "/assets/about/About_Ari.png";
   const banner_img = "/assets/banners/About_Header.png";
-  const banner_alt = "Sami Clark with her dog Ari."
+  const banner_alt = "Sami Clark with her dog Ari.";
   const about = page_content.About;
 </script>
 
 <main>
-  <Banner {banner_img} {banner_alt} />
+  <Banner
+    {banner_img}
+    {banner_alt} />
   <div class="w-full flex flex-col content">
     <section
       id="Trainer-Details"

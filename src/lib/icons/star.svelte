@@ -9,13 +9,7 @@
    */
 
   /** @type {Props} */
-  let {
-    activeFill = "#fab130",
-    inactiveFill = "#2B374E",
-    width = "250",
-    height = "65",
-    rating
-  } = $props();
+  let { activeFill = "#fab130", inactiveFill = "#2B374E", width = "250", height = "65", rating } = $props();
 
   /**
    * Converts the rating into a percentage for the specific star.

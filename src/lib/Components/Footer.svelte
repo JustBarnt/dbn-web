@@ -1,6 +1,6 @@
 <script>
-  import { footer as Footer_Items } from "$lib/content/footer";
-  import { site_content as content } from "$lib/content/content";
+  import { footer as Footer_Items } from "#lib/content/footer.js";
+  import { site_content as content } from "#lib/content/content.js";
   import { extractAnchors } from "./utils";
   /**
    * @typedef {Object} Props
