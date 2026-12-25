@@ -21,10 +21,6 @@ declare global {
     | "Dog Walking"
     | "Group Training";
 
-  type BannerKeys = "/home" | "/about" | "/classes" | "/faqs" | "/blogs";
-  type Banner = BannerKeys extends `/${infer T}` ? T : never;
-  type Banners = { [K in Banner]: BannersData };
-
   type IconKeys = "off_leash_training" | "relationship_building" | "behavioral_issues" | "obedience" | "positive_outlets" | "working_dogs";
   type Icons = { [K in IconKeys]: IconsData };
 
@@ -34,7 +30,6 @@ declare global {
     source: string | null;
   };
 
-  type BannersData = DbnImageData;
   type IconsData = DbnImageData;
 }
 

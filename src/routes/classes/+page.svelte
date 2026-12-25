@@ -1,8 +1,12 @@
 <script>
+  import classes_img from "/assets/banners/OurClasses_Header.png";
   import Banner from "$lib/Components/Banner.svelte";
   import { site_content } from "$lib/content/content";
   import IconBanner from "/assets/our-classes/OurClasses_Icons.png";
   import ClassesCard from "./ClassesCard.svelte";
+
+  const banner_img = classes_img;
+  const banner_alt =  "An image of a dog being walked.";
 
   const page_content = site_content["Our Classes"];
   const pkgs = page_content.Packages;
@@ -10,7 +14,7 @@
 </script>
 
 <main>
-  <Banner />
+  <Banner {banner_img} {banner_alt} />
   <section
     id="PrivateLessons"
     class="flex flex-col lg:px-24 lg:py-16 px-12 py-8 bg-white gap-y-12">

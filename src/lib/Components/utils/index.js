@@ -32,7 +32,7 @@ export function handleAnchorClick(event) {
  * @return {HTMLAnchorElement[]} - An array anchor elements that match the criteria
  */
 export function filterAnchors(anchors) {
-  const regex = /^#|^(\/about#|\/blogs#|\/classes#|\/faqs#|\/home#)/;
+  const regex = /^#|^(\/about#|\/blogs#|\/classes#|\/faqs#|\/#)/;
   return anchors.filter((anchor) => regex.test(anchor.getAttribute("href") ?? ""));
 }
 

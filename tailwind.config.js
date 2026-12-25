@@ -1,6 +1,6 @@
 import { skeleton } from "@skeletonlabs/tw-plugin";
 import { join } from "path";
-import { nature } from "./theme";
+import { nature } from "./theme.js";
 
 /** @type {import('tailwindcss').Config} */
 export default {
