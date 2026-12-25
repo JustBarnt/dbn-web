@@ -2,6 +2,10 @@
 @import "@skeletonlabs/skeleton";
 @import "nature.css";
 
+html {
+  color-scheme: light;
+}
+
 @theme {
   --font-ostrich_black: ostrich_sansblack, sans-serif;
   --font-ostrich_med: ostrich_sansmedium, sans-serif;
