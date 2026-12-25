@@ -3,7 +3,7 @@
 @import "nature.css";
 
 html {
-  color-scheme: light;
+  color-scheme: only light;
 }
 
 @theme {
