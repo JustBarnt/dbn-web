@@ -8,8 +8,14 @@
    * @property {string} Anchor - The anchor link to jump to
    */
 
-  /** @type {ClassObj} */
-  export let Class;
+  
+  /**
+   * @typedef {Object} Props
+   * @property {ClassObj} Class
+   */
+
+  /** @type {Props} */
+  let { Class } = $props();
 </script>
 
 <article class="card flex flex-col justify-around items-center gap-y-2 p-8 bg-white shadow-lg">

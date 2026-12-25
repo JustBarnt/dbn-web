@@ -1,6 +1,12 @@
 <script>
-  export let fill = "#fff";
-  export let width = "56";
+  /**
+   * @typedef {Object} Props
+   * @property {string} [fill]
+   * @property {string} [width]
+   */
+
+  /** @type {Props} */
+  let { fill = "#fff", width = "56" } = $props();
 </script>
 
 <a class="group hover:[&>svg>path]:fill-tertiary-500" href="https://www.instagram.com/dogsbynature_training">

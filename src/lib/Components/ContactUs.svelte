@@ -58,7 +58,7 @@
         <textarea
           class="resize-none w-full min-h-64"
           placeholder="Message"
-          name="message" />
+          name="message"></textarea>
       </label>
       <button
         type="submit"

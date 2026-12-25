@@ -6,6 +6,13 @@
   import { afterNavigate } from "$app/navigation";
   import { onMount } from "svelte";
   import { filterAnchors, handleAnchorClick, scrollToAnchor } from "$lib/Components/utils";
+  /**
+   * @typedef {Object} Props
+   * @property {import('svelte').Snippet} [children]
+   */
+
+  /** @type {Props} */
+  let { children } = $props();
 
   afterNavigate((event) => {
     const hash = window.location.hash.replace("#", "");
@@ -25,7 +32,7 @@
 <div class="grid w-screen grid-rows-[auto_1fr_auto]">
   <Header />
   <div class="bg-surface-50 space-y-4">
-    <slot />
+    {@render children?.()}
   </div>
   <Footer>
     <ContactUs />

@@ -1,8 +1,14 @@
 <script>
-  /** @type string */
-  export let banner_img = "";
-  /** @type string */
-  export let banner_alt = "";
+  
+  
+  /**
+   * @typedef {Object} Props
+   * @property {string} [banner_img]
+   * @property {string} [banner_alt]
+   */
+
+  /** @type {Props} */
+  let { banner_img = "", banner_alt = "" } = $props();
 </script>
 
 <img

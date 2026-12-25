@@ -2,12 +2,19 @@
   import { footer as Footer_Items } from "$lib/content/footer";
   import { site_content as content } from "$lib/content/content";
   import { extractAnchors } from "./utils";
+  /**
+   * @typedef {Object} Props
+   * @property {import('svelte').Snippet} [children]
+   */
+
+  /** @type {Props} */
+  let { children } = $props();
 
   const anchors = extractAnchors(content);
 </script>
 
 <footer class="flex flex-col">
-  <slot />
+  {@render children?.()}
   <div
     class="flex justify-center items-center font-neonoir text-2xl bg-primary-500 align-middle mx-auto w-full p-2 gap-x-4"
     data-name="copyright-el">

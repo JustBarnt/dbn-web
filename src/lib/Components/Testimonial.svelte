@@ -1,10 +1,20 @@
 <script>
   import Star from "$lib/icons/star.svelte";
-  export let rating;
-  export let name = "Samantha McClanahan";
-  export let href = "";
-  export let review =
-    "Vivamus aliquet elit vel pulvinar cursus. Vivamus tristique vehicula bibendum. Curabitur ultricies venenatis sem, eget iaculis eros aliquet posuere. Sed quis ante dapibus, elementum velit a, euismod ante. Donec dictum nisi nec metus vehicula laoreet. Etiam condimentum vehicula neque sed cursus. Pellentesque accumsan sagittis urna, a imperdiet metus sollicitudin sagittis. Pellentesque pretium turpis odio, at ullamcorper tellus venenatis sed. Fusce libero magna, ultricies eu magna a, convallis iaculis mi. Etiam sed tempus metus, nec scelerisque quam. Integer sit amet orci sed dui venenatis porta quis a urna. Curabitur non iaculis diam. Morbi faucibus leo ac odio semper, in pharetra diam tempus.";
+  /**
+   * @typedef {Object} Props
+   * @property {any} rating
+   * @property {string} [name]
+   * @property {string} [href]
+   * @property {string} [review]
+   */
+
+  /** @type {Props} */
+  let {
+    rating,
+    name = "Samantha McClanahan",
+    href = "",
+    review = "Vivamus aliquet elit vel pulvinar cursus. Vivamus tristique vehicula bibendum. Curabitur ultricies venenatis sem, eget iaculis eros aliquet posuere. Sed quis ante dapibus, elementum velit a, euismod ante. Donec dictum nisi nec metus vehicula laoreet. Etiam condimentum vehicula neque sed cursus. Pellentesque accumsan sagittis urna, a imperdiet metus sollicitudin sagittis. Pellentesque pretium turpis odio, at ullamcorper tellus venenatis sed. Fusce libero magna, ultricies eu magna a, convallis iaculis mi. Etiam sed tempus metus, nec scelerisque quam. Integer sit amet orci sed dui venenatis porta quis a urna. Curabitur non iaculis diam. Morbi faucibus leo ac odio semper, in pharetra diam tempus."
+  } = $props();
 </script>
 
 <article id="Testimonial-Card">

@@ -7,12 +7,18 @@
    * @property {string} Alt - The alternative text for the icon.
    */
 
-  /** @type {Offering} */
-  export let Offering;
-  /** @type {string} */
-  export let order = "order-1";
-  /** @type {string} */
-  export let flex_dir = "flex-row";
+  
+  
+  
+  /**
+   * @typedef {Object} Props
+   * @property {Offering} Offering
+   * @property {string} [order]
+   * @property {string} [flex_dir]
+   */
+
+  /** @type {Props} */
+  let { Offering, order = "order-1", flex_dir = "flex-row" } = $props();
 </script>
 
 <article class="w-full flex p-4 gap-2 {flex_dir} {order}">

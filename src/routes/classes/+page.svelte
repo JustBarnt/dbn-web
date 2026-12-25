@@ -37,13 +37,15 @@
             card_title={Level.Title}
             price={Level.Price}
             additional_info={Level.Additional}>
-            <div slot="image">
-              <img
-                class="mx-auto"
-                width="75%"
-                src={Level.Image}
-                alt="" />
-            </div>
+            {#snippet image()}
+                        <div>
+                <img
+                  class="mx-auto"
+                  width="75%"
+                  src={Level.Image}
+                  alt="" />
+              </div>
+                      {/snippet}
           </ClassesCard>
         {/each}
       </div>
@@ -67,13 +69,15 @@
             card_title={Level.Title}
             price={Level.Price}
             additional_info={Level.Additional}>
-            <div slot="image">
-              <img
-                class="mx-auto"
-                width="75%"
-                src={Level.Image}
-                alt="" />
-            </div>
+            {#snippet image()}
+                        <div>
+                <img
+                  class="mx-auto"
+                  width="75%"
+                  src={Level.Image}
+                  alt="" />
+              </div>
+                      {/snippet}
           </ClassesCard>
         {/each}
       </div>
@@ -96,13 +100,15 @@
             additional_info={Level.Additional}
             card_title={Level.Title}
             price={Level.Heading}>
-            <div slot="image">
-              <img
-                class="mx-auto"
-                width="75%"
-                src={Level.Image}
-                alt="" />
-            </div>
+            {#snippet image()}
+                        <div>
+                <img
+                  class="mx-auto"
+                  width="75%"
+                  src={Level.Image}
+                  alt="" />
+              </div>
+                      {/snippet}
           </ClassesCard>
         {/each}
       </div>

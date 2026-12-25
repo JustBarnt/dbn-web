@@ -1,6 +1,12 @@
 <script>
-  export let fill = "#85D170";
-  export let width = "56px";
+  /**
+   * @typedef {Object} Props
+   * @property {string} [fill]
+   * @property {string} [width]
+   */
+
+  /** @type {Props} */
+  let { fill = "#85D170", width = "56px" } = $props();
 </script>
 
 <a

@@ -1,25 +1,39 @@
 <script>
   import PawBP from "/assets/our-classes/OurClasses_PawprintBulletPoint.png";
 
-  /** @type string */
-  export let width = "w-full";
-  /** @type string */
-  export let card_title;
-  /** @type string */
-  export let price;
-  /** @type string[] */
-  export let card_points = [];
-  /** @type string */
-  export let additional_info = "";
+  
+  
+  
+  
+  
+  /**
+   * @typedef {Object} Props
+   * @property {string} [width]
+   * @property {any} card_title
+   * @property {any} price
+   * @property {any} [card_points]
+   * @property {string} [additional_info]
+   * @property {import('svelte').Snippet} [image]
+   */
 
-  $: card_id = card_title.replaceAll(/\s/g, "");
+  /** @type {Props} */
+  let {
+    width = "w-full",
+    card_title,
+    price,
+    card_points = [],
+    additional_info = "",
+    image
+  } = $props();
+
+  let card_id = $derived(card_title.replaceAll(/\s/g, ""));
 </script>
 
 <div
   id={card_id}
   class="card shadow-lg {width}">
   <div class="flex flex-col p-4 items-center gap-y-2">
-    <slot name="image" />
+    {@render image?.()}
     <h2 class="font-neonoir text-3xl whitespace-nowrap">
       {card_title}
     </h2>

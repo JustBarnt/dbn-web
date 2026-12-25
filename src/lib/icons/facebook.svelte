@@ -1,6 +1,12 @@
 <script>
-  export let fill = "#85D170";
-  export let width = "56px";
+  /**
+   * @typedef {Object} Props
+   * @property {string} [fill]
+   * @property {string} [width]
+   */
+
+  /** @type {Props} */
+  let { fill = "#85D170", width = "56px" } = $props();
 </script>
 
 <a class="group hover:[&>svg>path]:fill-tertiary-500" href="https://www.facebook.com/profile.php?id=61561320924750&mibextid=LQQJ4d">

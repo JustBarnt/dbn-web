@@ -1,5 +1,6 @@
+<!-- @migration-task Error while migrating Svelte code: Can't migrate code with beforeUpdate and afterUpdate. Please migrate by hand. -->
 <script>
-  import { page } from "$app/stores";
+  import { page } from "$app/state";
   import { beforeUpdate, onMount, afterUpdate } from "svelte";
   import logo from "/assets/logo.png";
 
@@ -13,7 +14,7 @@
     /** @type {NodeListOf<HTMLLIElement> | null} */
     let el = nav?.querySelectorAll("li") ?? null;
     /** @type {String} */
-    const pathName = $page.url.pathname;
+    const pathName = page.url.pathname;
 
     if (!nav || !el) return;
 

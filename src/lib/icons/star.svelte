@@ -1,9 +1,21 @@
 <script>
-  export let activeFill = "#fab130";
-  export let inactiveFill = "#2B374E";
-  export let width = "250";
-  export let height = "65";
-  export let rating;
+  /**
+   * @typedef {Object} Props
+   * @property {string} [activeFill]
+   * @property {string} [inactiveFill]
+   * @property {string} [width]
+   * @property {string} [height]
+   * @property {any} rating
+   */
+
+  /** @type {Props} */
+  let {
+    activeFill = "#fab130",
+    inactiveFill = "#2B374E",
+    width = "250",
+    height = "65",
+    rating
+  } = $props();
 
   /**
    * Converts the rating into a percentage for the specific star.
