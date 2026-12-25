@@ -20,7 +20,7 @@
 <article id="Testimonial-Card">
   <a
     {href}
-    class="card card-hover bg-white shadow-lg flex flex-col items-center p-4 border-t-primary-500 border-t-8 gap-4 h-full min-h-[50%]">
+    class="card bg-white shadow-lg flex flex-col items-center p-4 border-t-primary-500 border-t-8 gap-4 h-full min-h-[50%]">
     <div class="w-full">
       <span class="flex items-center justify-center">
         <Star {rating} />
