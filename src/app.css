@@ -82,6 +82,7 @@ html {
     @apply font-ostrich_black;
     @apply text-white;
     @apply shadow-md shadow-tertiary-700/30;
+    @apply cursor-pointer disabled:cursor-not-allowed disabled:opacity-50;
 
     background-color: var(--color-primary-500);
   }

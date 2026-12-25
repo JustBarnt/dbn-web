@@ -1,5 +1,5 @@
 import js from "@eslint/js";
-import svelte from "eslint-plugin-svelte";
+import svelte, { rules } from "eslint-plugin-svelte";
 import prettier from "eslint-config-prettier";
 import globals from "globals";
 
@@ -15,6 +15,15 @@ export default [
         ...globals.browser,
         ...globals.node
       }
+    }
+  },
+  {
+    rules: {
+      "no-unused-vars": ["warn", {
+        argsIgnorePattern: "^_",
+        varsIgnorePattern: "^_",
+        caughtErrorsIgnorePattern: "^_"
+      }]
     }
   },
   {
