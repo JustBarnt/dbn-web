@@ -27,8 +27,8 @@ export default [
           caughtErrorsIgnorePattern: "^_"
         }
       ],
-      "svelte/no-navigation-without-resolve": "off",
-    },
+      "svelte/no-navigation-without-resolve": "off"
+    }
   },
   {
     ignores: ["build/", ".svelte-kit/", "dist/", ".vercel/"]
