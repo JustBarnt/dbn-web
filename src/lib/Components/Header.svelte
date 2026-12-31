@@ -7,8 +7,7 @@
 </script>
 
 <header
-  class="flex lg:flex-row lg:justify-between lg:items-center flex-col gap-y-8 sticky top-0 z-1000 bg-surface-50/80 backdrop-blur-xs p-4 border-b-primary-500 border-b-8
-  before:absolute before:inset-x-0 before:bottom-full before:h-24 before:bg-surface-50 before:content-['']">
+  class="flex lg:flex-row lg:justify-between lg:items-center flex-col gap-y-4 sticky top-0 z-1000 bg-surface-50/80 backdrop-blur-xs p-4 border-b-primary-500 border-b-8">
   <div class="flex justify-between items-center lg:contents">
     <img
       class="self-center"
@@ -44,11 +43,11 @@
       class="lg:w-1/3 lg:min-w-100"
       data-name="nav-el">
       <ul class="font-ostrich_med dbn-ul-list lg:justify-between justify-evenly md:text-3xl text-2xl">
-        <li class={pathname === "/" ? "active" : ""}><a href="/">HOME</a></li>
-        <li class={pathname === "/classes" ? "active" : ""}><a href="/classes">OUR CLASSES</a></li>
-        <li class={pathname === "/faqs" ? "active" : ""}><a href="/faqs">FAQS</a></li>
-        <li class={pathname === "/blogs" ? "active" : ""}><a href="/blogs">BLOG</a></li>
-        <li class={pathname === "/about" ? "active" : ""}><a href="/about">YOUR TRAINER</a></li>
+        <li class={pathname === "/" ? "active" : ""}>       <a onclick={() => (open = false)} href="/">HOME</a></li>
+        <li class={pathname === "/classes" ? "active" : ""}><a onclick={() => (open = false)} href="/classes">OUR CLASSES</a></li>
+        <li class={pathname === "/faqs" ? "active" : ""}>   <a onclick={() => (open = false)} href="/faqs">FAQS</a></li>
+        <li class={pathname === "/blogs" ? "active" : ""}>  <a onclick={() => (open = false)} href="/blogs">BLOG</a></li>
+        <li class={pathname === "/about" ? "active" : ""}>  <a onclick={() => (open = false)} href="/about">YOUR TRAINER</a></li>
       </ul>
     </nav>
     <div
