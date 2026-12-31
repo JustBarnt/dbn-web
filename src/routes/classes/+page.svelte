@@ -39,7 +39,7 @@
         <p class="text-sm">{Lessons.Desc}</p>
       </div>
       <div class="flex lg:flex-row flex-col lg:items-stretch lg:justify-start items-center justify-center lg:gap-x-8 gap-y-8">
-        {#each Lessons.Levels as Level}
+        {#each Lessons.Levels as Level (Level)}
           <ClassesCard
             card_points={Level.Details}
             card_title={Level.Title}
@@ -72,7 +72,7 @@
         <p class="text-sm">{Walks.Desc}</p>
       </div>
       <div class="grid lg:grid-cols-3 md:grid-cols-1 lg:gap-8 gap-y-8">
-        {#each Walks.Levels as Level}
+        {#each Walks.Levels as Level (Level)}
           <ClassesCard
             card_points={Level.Details}
             card_title={Level.Title}
@@ -104,7 +104,7 @@
         <p class="text-sm">{Classes.Desc}</p>
       </div>
       <div class="grid lg:grid-cols-3 md:grid-cols-1 lg:gap-8 gap-y-8">
-        {#each Classes.Levels as Level}
+        {#each Classes.Levels as Level (Level)}
           <ClassesCard
             width="w-full"
             additional_info={Level.Additional}

@@ -23,14 +23,14 @@
   <div
     class="lg:grid lg:grid-cols-[auto_auto_auto] flex flex-col justify-around bg-tertiary-500"
     data-name="footer-el">
-    {#each Footer_Items as item}
+    {#each Footer_Items as item (item)}
       <div class="flex flex-col gap-2 lg:bg-tertiary-500 lg:even:bg-tertiary-500 even:bg-tertiary-700 p-4">
         <h3 class="text-2xl font-neonoir tracking-wide text-white border-b-4 border-secondary-500 pb-2">{item.title}</h3>
         <div class="lg:grid lg:grid-cols-3 flex flex-col">
           <ul class="footer-list">
-            {#each item.items as i}
+            {#each item.items as i (i)}
               {#if i.link !== ""}
-                {#each anchors as anchor}
+                {#each anchors as anchor (anchor)}
                   {#if i.item === anchor.Title}
                     <li>
                       <a

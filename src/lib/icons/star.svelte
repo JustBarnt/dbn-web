@@ -46,7 +46,7 @@
     </clipPath>
   </defs>
 
-  {#each Array(5) as _, index}
+  {#each Array(5) as _, index (index)}
     <g transform="translate({576 * index}, 0)">
       <path
         stroke={inactiveFill}
@@ -58,7 +58,7 @@
   {/each}
 
   <g clip-path="url(#{clipId})">
-    {#each Array(5) as _, index}
+    {#each Array(5) as _, index (index)}
       <g transform="translate({576 * index}, 0)">
         <path
           fill={inactiveFill}

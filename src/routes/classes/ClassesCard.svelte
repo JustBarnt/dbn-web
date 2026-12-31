@@ -27,7 +27,7 @@
     </h2>
     <h3 class="font-ostrich_black text-xl text-primary-500">{price}</h3>
     <div class="grid grid-cols-[35px_auto] grid-flow-row gap-2 items-center {card_points.length === 0 ? 'hidden' : ''}">
-      {#each card_points as point}
+      {#each card_points as point (point)}
         <img
           src={PawBP}
           alt="" />

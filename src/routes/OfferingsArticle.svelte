@@ -31,7 +31,7 @@
     <h3 class="font-neonoir text-tertiary-500 text-3xl">
       {Offering.Title}
     </h3>
-    {#each Offering.Details as Detail}
+    {#each Offering.Details as Detail (Detail)}
       <p class="text-sm font-sans">
         {Detail}
       </p>

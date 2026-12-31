@@ -26,12 +26,12 @@
       class="w-full px-16 flex flex-col gap-12 bg-white py-8">
       <h1 class="font-ostrich_black text-xl hero">{about.Hero}</h1>
       <div class="space-y-4 font-sans about">
-        {#each about["Your Trainer"] as p}
+        {#each about["Your Trainer"] as p (p)}
           <p>{p}</p>
         {/each}
       </div>
       <div class="grid lg:grid-rows-1 lg:grid-cols-2 grid-cols-1 grid-rows-2 gap-x-12 py-8 ari-louie">
-        {#each about.Dogs as item, index}
+        {#each about.Dogs as item, index (index)}
           <div class="flex flex-col gap-y-4">
             <enhanced:img
               class="shadow-sm w-full h-auto {index == 0 ? 'louie' : 'ari'}"
@@ -40,7 +40,7 @@
               sizes="(min-width: 1024px) 50vw, 100vw"
               loading="lazy" />
             <h1 class="h1 font-neonoir">{index == 0 ? "Louie" : "Ari"}</h1>
-            {#each item.text as text}
+            {#each item.text as text (text)}
               <p>{text}</p>
             {/each}
           </div>

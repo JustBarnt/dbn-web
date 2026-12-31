@@ -26,7 +26,7 @@
   <h3 class="font-neonoir text-2xl text-center">
     {Class.Title}
   </h3>
-  {#each Class.Details as Detail}
+  {#each Class.Details as Detail (Detail)}
     <p class="text-sm font-sans text-center py-4">{Detail}</p>
   {/each}
   <a

@@ -35,7 +35,7 @@
     <section
       id="Training-Details-Grid"
       class="grid lg:grid-cols-2 md:grid-rows-2 md:grid-cols-1">
-      {#each Offers.Offerings as Offering, index}
+      {#each Offers.Offerings as Offering, index (index)}
         <OfferingsArticle
           {Offering}
           order="order-{index + 1}"
@@ -63,7 +63,7 @@
       <p class="text-sm font-sans text-center">{Classes.Desc}</p>
     </div>
     <div class="grid lg:grid-rows-1 lg:grid-cols-3 lg:gap-x-12 gap-y-4">
-      {#each Classes.Classes as Class}
+      {#each Classes.Classes as Class (Class)}
         <ClassesArticle {Class} />
       {/each}
     </div>
