@@ -11,6 +11,8 @@
   /** @type {Props} */
   let { activeFill = "#fab130", inactiveFill = "#2B374E", width = "250", height = "65", rating } = $props();
 
+  const clipId = $props.id();
+
   /**
    * Converts the rating into a percentage for the specific star.
    * @param {number} rating Total rating
@@ -35,7 +37,7 @@
   class="star"
   shape-rendering="geometricPrecision">
   <defs>
-    <clipPath id="clipStar">
+    <clipPath id={clipId}>
       <rect
         x="0"
         y="0"
@@ -55,7 +57,7 @@
     </g>
   {/each}
 
-  <g clip-path="url(#clipStar)">
+  <g clip-path="url(#{clipId})">
     {#each Array(5) as _, index}
       <g transform="translate({576 * index}, 0)">
         <path

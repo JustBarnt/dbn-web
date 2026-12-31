@@ -9,6 +9,11 @@
   const about = page_content.About;
 </script>
 
+<svelte:head>
+  <title>Meet Your Trainer, Sami Clark | Dogs By Nature</title>
+  <meta name="description" content="Sami Clark is a certified dog trainer with over 20 years of experience, specializing in confidence building, aggression and resource guarding." />
+</svelte:head>
+
 <main>
   <Banner
     {banner_img}

@@ -12,6 +12,12 @@
   const { Lessons, Walks, Classes } = pkgs;
 </script>
 
+
+<svelte:head>
+  <title>Dog Training Classes in Dayton | Dogs By Nature</title>
+  <meta name="description" content="Private lessons, group classes and dog walks, from puppy socialization and CGC prep to confidence building and sport dog work." />
+</svelte:head>
+
 <main>
   <Banner
     {banner_img}

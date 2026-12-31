@@ -3,6 +3,12 @@
   const faqs = Object.entries(site_content.FAQ);
 </script>
 
+
+<svelte:head>
+  <title>Dog Training FAQs | Dogs By Nature</title>
+  <meta name="description" content="Answers to common questions about training with Dogs By Nature in the Dayton, Ohio area." />
+</svelte:head>
+
 <main
   id="FAQ-Page"
   class="flex flex-col content w-full">

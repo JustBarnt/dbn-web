@@ -113,7 +113,7 @@ export const site_content = {
     }
   },
   About: {
-    Hero: "Owner | Certified Dog Trainer | Over 19 Years of Experience | Specialized in confidence building, aggression, resource guarding, and more",
+    Hero: "Owner | Certified Dog Trainer | Over 20 Years of Experience | Specialized in confidence building, aggression, resource guarding, and more",
     "Your Trainer": [
       "Welcome to the Heart of Dogs by Nature! When you come train with me your dog becomes part of my pack and I will do everything I can to set both you and your dog up for success. Respecting your dog for who they are while still setting boundaries, creating clear communication, and getting you both prepared for life. Although I am a balanced trainer it is 99% positive and game-based training. I take time to get to know you and your dog before just recommending a tool to use and no matter what we use I take the time to make sure your dog fully understands what the tool even is whether its a martingale, slip lead, prong collar, E-collar, or harness",
       "I started dog training in 2005. My Grandfather trained police dogs and competed in many sporting events. I would spend my summers helping him at the kennel learning as much as I could from him, helping him with obedience and scent detection training at his business. Those summers really sparked my passion for dog training. Seeing the lightbulb go off in the dog's head when they finally understand what is being asked of them, is still my favorite part of training today!",

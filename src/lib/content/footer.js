@@ -36,7 +36,7 @@ export const footer = [
       },
       {
         link: "",
-        item: "Green County"
+        item: "Greene County"
       },
       {
         link: "",
@@ -44,7 +44,7 @@ export const footer = [
       },
       {
         link: "",
-        item: "Buttler County"
+        item: "Butler County"
       },
       {
         link: "",
@@ -110,7 +110,7 @@ export const footer = [
       },
       {
         link: "",
-        item: "Firework Desensitation"
+        item: "Firework Desensitization"
       },
       {
         link: "",

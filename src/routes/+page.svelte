@@ -15,6 +15,12 @@
   const { Offers, Classes } = page_content;
 </script>
 
+
+<svelte:head>
+  <title>Dog Training in Dayton, OH | Dogs By Nature</title>
+  <meta name="description" content="Private lessons, group classes and dog walking in the Dayton area. Help with obedience, off-leash work, behavior issues and more." />
+</svelte:head>
+
 <main
   id="Home-Page"
   class="flex flex-col content w-full">

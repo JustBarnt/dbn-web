@@ -17,7 +17,7 @@
   } = $props();
 </script>
 
-<article id="Testimonial-Card">
+<article class="Testimonial-Card">
   <a
     {href}
     class="card bg-white shadow-lg flex flex-col items-center p-4 border-t-primary-500 border-t-8 gap-4 h-full min-h-[50%]">
