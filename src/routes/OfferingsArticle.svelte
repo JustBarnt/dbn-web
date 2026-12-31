@@ -38,6 +38,8 @@
     {/each}
     <a
       href="/classes"
-      class="font-ostrich_black text-primary-500 hover:text-tertiary-500">LEARN MORE</a>
+      class="font-ostrich_black text-primary-500 hover:text-tertiary-500">
+      LEARN MORE
+    </a>
   </div>
 </article>

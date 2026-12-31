@@ -35,7 +35,9 @@
                     <li>
                       <a
                         href="/classes#{anchor.Anchor}"
-                        class="font-ostrich_black tracking-widest leading-snug text-white text-base whitespace-pre-line underline">{i.item}</a>
+                        class="font-ostrich_black tracking-widest leading-snug text-white text-base whitespace-pre-line underline">
+                        {i.item}
+                      </a>
                     </li>
                   {/if}
                 {/each}

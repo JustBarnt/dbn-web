@@ -28,9 +28,13 @@
     data-name="contact-el">
     <a
       class="lg:mr-4 text-lg px-7 py-3 min-w-fit rounded-[999px] bg-primary-500 hover:bg-tertiary-500 text-primary-contrast-500 font-neonoir"
-      href="#contact-us-form">Contact Us</a>
+      href="#contact-us-form">
+      Contact Us
+    </a>
     <a
       class="font-ostrich_black text-secondary-500 text-2xl whitespace-nowrap"
-      href="tel:937-272-7697">937-272-7697</a>
+      href="tel:937-272-7697">
+      937-272-7697
+    </a>
   </div>
 </header>

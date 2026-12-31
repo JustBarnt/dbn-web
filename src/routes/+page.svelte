@@ -15,10 +15,11 @@
   const { Offers, Classes } = page_content;
 </script>
 
-
 <svelte:head>
   <title>Dog Training in Dayton, OH | Dogs By Nature</title>
-  <meta name="description" content="Private lessons, group classes and dog walking in the Dayton area. Help with obedience, off-leash work, behavior issues and more." />
+  <meta
+    name="description"
+    content="Private lessons, group classes and dog walking in the Dayton area. Help with obedience, off-leash work, behavior issues and more." />
 </svelte:head>
 
 <main
@@ -71,8 +72,9 @@
     <h1 class="font-ostrich_black text-tertiary-contrast-500 lg:text-5xl text-center text-2xl w-full lg:grow">{heros[1]}</h1>
     <a
       href="#contact-us-form"
-      class="lg:px-16 lg:py-4 px-8 py-2 bg-primary-500 rounded-[999px] lg:shrink text-white font-ostrich_black lg:whitespace-nowrap hover:bg-white hover:text-tertiary-500"
-      >SCHEDULE A FREE EVALUATION</a>
+      class="lg:px-16 lg:py-4 px-8 py-2 bg-primary-500 rounded-[999px] lg:shrink text-white font-ostrich_black lg:whitespace-nowrap hover:bg-white hover:text-tertiary-500">
+      SCHEDULE A FREE EVALUATION
+    </a>
   </nav>
   <section
     id="Testimonials"
@@ -89,6 +91,8 @@
     </div>
     <a
       href="https://www.google.com/search?q=dogs+by+nature+dayton+reviews&sca_esv=4a613a7dfdc85553&sca_upv=1&sxsrf=ADLYWIJmYNWU-S6rLOIUOFAqGnNx_nDc4w%3A1724607188046&source=hp&ei=1GrLZuYL7uTk2g_noZDgDw&iflsig=AL9hbdgAAAAAZst45MiseGkTiwS6dza70KrrnuftbvaN&ved=0ahUKEwjmxcW21pCIAxVuMlkFHecQBPwQ4dUDCBg&uact=5&oq=dogs+by+nature+dayton+reviews&gs_lp=Egdnd3Mtd2l6Ih1kb2dzIGJ5IG5hdHVyZSBkYXl0b24gcmV2aWV3czIFEAAYgAQyCxAAGIAEGIYDGIoFMgsQABiABBiGAxiKBTIIEAAYgAQYogQyCBAAGIAEGKIEMggQABiABBiiBDIIEAAYgAQYogRIvilQ2AJY6ihwBHgAkAEAmAF_oAHUFaoBBDMwLjK4AQPIAQD4AQGYAiSgApIWqAIKwgIHECMYJxjqAsICChAjGIAEGCcYigXCAhEQLhiABBixAxjRAxiDARjHAcICCxAuGIAEGNEDGMcBwgILEC4YgAQYsQMYgwHCAg4QLhiABBixAxjRAxjHAcICDhAAGIAEGLEDGIMBGIoFwgIEECMYJ8ICCBAuGIAEGLEDwgIIEAAYgAQYsQPCAgsQLhiABBixAxjUAsICCxAAGIAEGJIDGIoFwgILEC4YgAQYxwEYrwHCAggQABiABBjJA8ICDhAuGIAEGLEDGIMBGNQCwgIOEAAYgAQYsQMYgwEYyQPCAgsQABiABBixAxiDAcICDhAuGIAEGMcBGI4FGK8BwgIEEAAYA8ICBRAuGIAEwgIGEAAYFhgewgICECbCAggQABgWGB4YD8ICCBAAGKIEGIkFmAMFkgcEMzMuM6AHo-0B&sclient=gws-wiz#lrd=0x8840850d161a03db:0xd883eb6b49bd58f3,1,,,,"
-      class="px-8 py-4 bg-primary-500 rounded-[999px] text-primary-contrast-500 font-ostrich_black hover:bg-tertiary-500 text-center">View More</a>
+      class="px-8 py-4 bg-primary-500 rounded-[999px] text-primary-contrast-500 font-ostrich_black hover:bg-tertiary-500 text-center">
+      View More
+    </a>
   </section>
 </main>

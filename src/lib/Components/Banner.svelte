@@ -14,4 +14,4 @@
   src={banner_img}
   alt={banner_alt}
   sizes="100vw"
-  fetchpriority="high"/>
+  fetchpriority="high" />
